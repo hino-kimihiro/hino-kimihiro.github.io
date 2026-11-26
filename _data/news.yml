@@ -1,7 +1,7 @@
 # 新しいニュースを先頭に追加してください。日付は YYYY-MM-DD、年だけなら YYYY を使用。
 - date: '2026-11-26'
   display_date: '2026.11.26'
-  title: '通勤距離と歩数の関連を分析したYinan Chenさんの論文がApplied Spatial Analysis and Policyに掲載されました。'
+  title: '歩きやすい都心部にも歩数の少ない人がいることなど、都市圏の歩行行動の多様性を明らかにしたYinan Chenさんの論文がApplied Spatial Analysis and Policyに掲載されました。'
   journal: 'Applied Spatial Analysis and Policy'
   url: 'https://doi.org/10.1007/s12061-026-10083-2'
 - date: '2026-11-01'
@@ -10,6 +10,7 @@
 - date: '2026-10-31'
   display_date: '2026.10.31'
   title: '国土交通省・日本都市計画学会「海外の都市政策に関する研究発表会」において、最優秀賞（代表：飯田晶子）と優秀賞（代表：吉野和泰）を受賞しました。'
+  url: 'https://www.mlit.go.jp/kokusai/kokusai_tk3_000218.html'
 - date: '2026-10-15'
   display_date: '2026.10.15'
   title: '2011年に建築研究資料として公表された「防犯まちづくりガイド」のWeb版を公開しました。'
