@@ -67,7 +67,7 @@ layout: null
 <div class="wrap layout"><div>
 <section id="news"><div class="section-heading"><h2>News <span lang="ja">／ お知らせ</span></h2></div><ul class="line-list news-list">
 {% for item in site.data.news limit:3 %}
-<li><time class="date"{% if item.date.size == 10 %} datetime="{{ item.date }}"{% endif %}>{{ item.display_date | default: item.date }}</time>{% if item.url %}<a href="{{ item.url | escape }}">{{ item.title | escape }}</a>{% else %}{{ item.title | escape }}{% endif %}</li>
+<li><time class="date"{% if item.date.size == 10 %} datetime="{{ item.date }}"{% endif %}>{{ item.display_date | default: item.date }}</time>{% capture news_title %}{% if item.journal %}{% assign title_parts = item.title | split: item.journal %}{% if title_parts.size == 2 %}{{ title_parts[0] | escape }}<em>{{ item.journal | escape }}</em>{{ title_parts[1] | escape }}{% else %}{{ item.title | escape }}{% endif %}{% else %}{{ item.title | escape }}{% endif %}{% endcapture %}{% if item.url %}<a href="{{ item.url | escape }}">{{ news_title }}</a>{% else %}{{ news_title }}{% endif %}</li>
 {% endfor %}
 </ul><p class="archive-link"><a href="/news.html">View all news / 過去のお知らせ一覧 →</a></p></section>
 </div><aside>
