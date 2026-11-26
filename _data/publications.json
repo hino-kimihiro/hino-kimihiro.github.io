@@ -409,6 +409,18 @@
   ],
   "coauthor_recent": [
     {
+      "id": 92,
+      "citation": "Yinan Chen, Kimihiro Hino, Hayato Nishi, “Walking Heterogeneity in a Walkable Metropolis: An Analysis of Commuting Distance and Step Counts Across Workdays and Non-workdays in the Greater Tokyo Area”, Applied Spatial Analysis and Policy, 19:311, 2026.",
+      "doi": "10.1007/s12061-026-10083-2",
+      "source_order": 0,
+      "corresponding_author": true,
+      "corresponding_authors": [
+        "Kimihiro Hino"
+      ],
+      "correspondence_status": "user_confirmed",
+      "journal": "Applied Spatial Analysis and Policy"
+    },
+    {
       "id": 1,
       "citation": "磯山亜純・橋本成仁・氏原岳人・樋野公宏・渡邊詩穏「小学生の登校時における通学行動と移動自由性の関連性 同伴者形態に着目して」都市計画論文集, 61(3), 1896–1902, 2026年10月.",
       "doi": "10.11361/journalcpij.61.1896",
