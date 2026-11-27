@@ -1,4 +1,8 @@
 # 新しいニュースを先頭に追加してください。日付は YYYY-MM-DD、年だけなら YYYY を使用。
+- date: '2026-11-27'
+  display_date: '2026.11.27'
+  title: 'Track 3 (Social Well-being) の審査委員長を務めたWE AT Challenge 2026が開催されました。'
+  url: 'https://we-at.tokyo/'
 - date: '2026-11-26'
   display_date: '2026.11.26'
   title: '歩きやすい都心部にも歩数の少ない人がいることなど、都市圏の歩行行動の多様性を明らかにしたYinan Chenさんの論文がApplied Spatial Analysis and Policyに掲載されました。'
