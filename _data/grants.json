@@ -29,15 +29,6 @@
       "kaken": "23H00201",
       "kaken_status": "交付",
       "period_display": "2023–2026年度"
-    },
-    {
-      "title": "人流・歩数データを活用した健康まちづくりの研究",
-      "period": "2023–2027",
-      "funder": "ジオテクノロジーズ株式会社・共同研究",
-      "role": "研究代表者",
-      "lead": "樋野公宏",
-      "kaken": "",
-      "period_display": "2023–2027年度"
     }
   ],
   "completed": [
@@ -408,5 +399,25 @@
     }
   ],
   "kaken_profile": "https://nrid.nii.ac.jp/ja/nrid/1000030391600/",
-  "source": "https://sites.google.com/site/hinokimihiro/home/fund"
+  "source": "https://sites.google.com/site/hinokimihiro/home/fund",
+  "collaborative": [
+    {
+      "title": "スタートアップの成長段階別立地動態におけるオフィス賃料の影響分析",
+      "period": "2026–2027",
+      "period_display": "2026–2027年度",
+      "funder": "株式会社estie",
+      "type": "共同研究",
+      "role": "研究分担者",
+      "lead": "長谷川大輔"
+    },
+    {
+      "title": "人流・歩数データを活用した健康まちづくりの研究",
+      "period": "2023–2027",
+      "funder": "ジオテクノロジーズ株式会社",
+      "role": "研究代表者",
+      "lead": "樋野公宏",
+      "period_display": "2023–2027年度",
+      "type": "共同研究"
+    }
+  ]
 }
