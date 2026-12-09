@@ -30,17 +30,23 @@ layout: null
 <a class="back" href="/">← Home</a>
 <h1>Research Projects &amp; Grants <span lang="ja">／ 研究課題・研究費</span></h1>
 <p class="lead">研究代表・分担・参加した研究課題を掲載しています。研究期間は原則として年度表示です。科研費の詳細は <a href="{{ site.data.grants.kaken_profile | escape }}">KAKEN 研究者ページ</a>をご参照ください。</p>
-<nav class="tabs"><a href="#current">Current Projects</a><a href="#completed">Completed Projects</a><a href="#bri">Building Research Institute</a></nav>
+<nav class="tabs"><a href="#current">Current Research Grants</a><a href="#collaborative">Collaborative Research</a><a href="#completed">Completed Projects</a><a href="#bri">Building Research Institute</a></nav>
 <section id="current">
-<h2>Current Projects <span lang="ja">／ 実施中の研究課題</span></h2>
+<h2>Current Research Grants <span lang="ja">／ 実施中の競争的研究費・助成金</span></h2>
 <ul class="projects">{% for item in site.data.grants.current %}
-<li><div class="project-title">{{ item.title | escape }}</div><div class="meta"><span class="period">{{ item.period_display | escape }}</span> · {{ item.funder | escape }}{% if item.role %} · {{ item.role | escape }}{% endif %}{% if item.lead and item.role != '研究代表者' %}（研究代表者：{{ item.lead | escape }}）{% endif %}{% if item.kaken %} · <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-{{ item.kaken }}/">KAKEN {{ item.kaken | escape }}</a>{% endif %}</div></li>
+<li><div class="project-title">{{ item.title | escape }}</div><div class="meta"><span class="period">{{ item.period_display | escape }}</span> · {{ item.funder | escape }}{% if item.role %} · {{ item.role | escape }}{% endif %}{% if item.lead and item.role != '研究代表者' %}（研究代表者：{{ item.lead | escape }}）{% endif %}{% if item.kaken and item.kaken != '' %} · <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-{{ item.kaken }}/">KAKEN {{ item.kaken | escape }}</a>{% endif %}</div></li>
+{% endfor %}</ul>
+</section>
+<section id="collaborative">
+<h2>Collaborative Research <span lang="ja">／ 共同研究</span></h2>
+<ul class="projects">{% for item in site.data.grants.collaborative %}
+<li><div class="project-title">{{ item.title | escape }}</div><div class="meta"><span class="period">{{ item.period_display | escape }}</span> · {{ item.funder | escape }} · {{ item.role | escape }}{% if item.lead and item.role != '研究代表者' %}（研究代表者：{{ item.lead | escape }}）{% endif %}</div></li>
 {% endfor %}</ul>
 </section>
 <section id="completed">
 <h2>Completed Projects <span lang="ja">／ 終了した研究課題</span></h2>
 <ul class="projects">{% for item in site.data.grants.completed %}
-<li><div class="project-title">{{ item.title | escape }}</div><div class="meta"><span class="period">{{ item.period_display | escape }}</span> · {{ item.funder | escape }}{% if item.role %} · {{ item.role | escape }}{% endif %}{% if item.lead_label %} · {{ item.lead_label | escape }}：{{ item.lead | escape }}{% elsif item.lead and item.role != '研究代表者' and item.kaken %}（研究代表者：{{ item.lead | escape }}）{% endif %}{% if item.kaken %} · <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-{{ item.kaken }}/">KAKEN {{ item.kaken | escape }}</a>{% endif %}{% if item.participants %} · 研究メンバー：{{ item.participants | escape }}{% endif %}{% if item.award %} · <span class="award">{{ item.award | escape }}受賞</span>{% endif %}</div></li>
+<li><div class="project-title">{{ item.title | escape }}</div><div class="meta"><span class="period">{{ item.period_display | escape }}</span> · {{ item.funder | escape }}{% if item.role %} · {{ item.role | escape }}{% endif %}{% if item.lead_label %} · {{ item.lead_label | escape }}：{{ item.lead | escape }}{% elsif item.lead and item.role != '研究代表者' and item.kaken %}（研究代表者：{{ item.lead | escape }}）{% endif %}{% if item.kaken and item.kaken != '' %} · <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-{{ item.kaken }}/">KAKEN {{ item.kaken | escape }}</a>{% endif %}{% if item.participants %} · 研究メンバー：{{ item.participants | escape }}{% endif %}{% if item.award %} · <span class="award">{{ item.award | escape }}受賞</span>{% endif %}</div></li>
 {% endfor %}</ul>
 </section>
 <section id="bri">
