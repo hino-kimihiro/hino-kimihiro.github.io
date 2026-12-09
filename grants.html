@@ -39,7 +39,12 @@ layout: null
 </section>
 <section id="collaborative">
 <h2>Collaborative Research <span lang="ja">／ 共同研究</span></h2>
+<h3>Ongoing <span lang="ja">／ 実施中</span></h3>
 <ul class="projects">{% for item in site.data.grants.collaborative %}
+<li><div class="project-title">{{ item.title | escape }}</div><div class="meta"><span class="period">{{ item.period_display | escape }}</span> · {{ item.funder | escape }} · {{ item.role | escape }}{% if item.lead and item.role != '研究代表者' %}（研究代表者：{{ item.lead | escape }}）{% endif %}</div></li>
+{% endfor %}</ul>
+<h3>Completed <span lang="ja">／ 終了</span></h3>
+<ul class="projects">{% for item in site.data.grants.collaborative_completed %}
 <li><div class="project-title">{{ item.title | escape }}</div><div class="meta"><span class="period">{{ item.period_display | escape }}</span> · {{ item.funder | escape }} · {{ item.role | escape }}{% if item.lead and item.role != '研究代表者' %}（研究代表者：{{ item.lead | escape }}）{% endif %}</div></li>
 {% endfor %}</ul>
 </section>
