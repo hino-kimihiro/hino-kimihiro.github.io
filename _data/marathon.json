@@ -1,6 +1,11 @@
 {
   "half_marathon": [
     {
+      "date": "2026-12-13",
+      "location": "Chikusei",
+      "time": "01:29:01"
+    },
+    {
       "date": "2026-02-01",
       "location": "Moriya",
       "time": "01:27:30"
