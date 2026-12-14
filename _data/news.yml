@@ -1,4 +1,8 @@
 # 新しいニュースを先頭に追加してください。日付は YYYY-MM-DD、年だけなら YYYY を使用。
+- date: '2026-12-13'
+  display_date: '2026.12.13'
+  title: 'Still managed a sub-90-minute half marathon this season.'
+  url: 'https://hino-kimihiro.github.io/marathon.html'
 - date: '2026-11-27'
   display_date: '2026.11.27'
   title: 'Track 3 (Social Well-being) の審査委員長を務めたWE AT Challenge 2026が開催されました。'
