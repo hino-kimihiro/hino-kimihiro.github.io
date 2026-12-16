@@ -5,7 +5,7 @@ layout: null
 <html lang="ja">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="University teaching, invited lectures and academic talks by Kimihiro Hino.">
+<meta name="description" content="Invited lectures, academic talks and university teaching by Kimihiro Hino.">
 <title>Lectures | Kimihiro Hino</title>
 <link rel="stylesheet" href="/assets/style.css">
 <style>
@@ -30,14 +30,30 @@ layout: null
 <header><div class="wrap head"><a class="brand" href="/">Kimihiro Hino / 樋野公宏</a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/about.html">About</a><a href="/research.html">Research</a><a href="/publications.html">Articles</a><a href="/lectures.html" aria-current="page">Lectures</a><a href="/essays.html">Essays</a><a href="/books.html">Books</a><a href="/committee.html">Committee</a></nav></div></header>
 <main class="main">
 <a class="back" href="/">← Home</a>
-<h1>Lectures <span lang="ja">／ 講義・講演</span></h1>
-<p>大学での担当授業、および2009年以降の招待講演・講演記録</p>
+<h1>Lectures <span lang="ja">／ 講演・講義</span></h1>
+<p>2009年以降の招待講演・講演記録、および大学での担当授業</p>
 <p class="intro">多数のご依頼を頂戴し有難うございます。原則として単発の一般向け講演はお断りしています。ご了承ください。</p>
 <nav class="tabs" aria-label="Lecture categories">
-<a href="#teaching">Teaching</a>
 <a href="#academic">Academic Lectures ({{ site.data.lectures_academic_all.size }})</a>
 <a href="#public">Public and Professional Lectures ({{ site.data.lectures_public_professional.size }})</a>
+<a href="#teaching">Teaching</a>
 </nav>
+<section id="academic">
+<h2>Academic Lectures <span lang="ja">／ 学術講演</span></h2>
+{% assign academic_years = site.data.lectures_academic_all | group_by_exp: "item", "item.date | slice: 0, 4" %}
+{% for yr in academic_years %}
+<h3>{{ yr.name }}</h3>
+<ol class="bibliography">{% for item in yr.items %}<li>{% if item.link_url %}{{ item.citation_before_link | escape }}<a href="{{ item.link_url | escape }}">{{ item.link_text | escape }}</a>{{ item.citation_after_link | escape }}{% else %}{{ item.citation | escape }}{% endif %}</li>{% endfor %}</ol>
+{% endfor %}
+</section>
+<section id="public">
+<h2>Public and Professional Lectures <span lang="ja">／ 一般・実務者向け講演</span></h2>
+{% assign public_years = site.data.lectures_public_professional | group_by_exp: "item", "item.date | slice: 0, 4" %}
+{% for yr in public_years %}
+<h3>{{ yr.name }}</h3>
+<ol class="bibliography">{% for item in yr.items %}<li>{{ item.citation | escape }}{% if item.url %} <a href="{{ item.url | escape }}">動画</a>{% endif %}</li>{% endfor %}</ol>
+{% endfor %}
+</section>
 <section id="teaching">
 <h2>Teaching <span lang="ja">／ 大学教育</span></h2>
 <section id="courses">
@@ -69,22 +85,6 @@ layout: null
 <p>輪講のテーマ、活動記録、成果物等は、研究室ウェブサイトに掲載しています。</p>
 <p><a href="https://ua.t.u-tokyo.ac.jp/research/journal-club/">住宅・都市解析研究室：輪講 / Seminar</a></p>
 </section>
-</section>
-<section id="academic">
-<h2>Academic Lectures <span lang="ja">／ 学術講演</span></h2>
-{% assign academic_years = site.data.lectures_academic_all | group_by_exp: "item", "item.date | slice: 0, 4" %}
-{% for yr in academic_years %}
-<h3>{{ yr.name }}</h3>
-<ol class="bibliography">{% for item in yr.items %}<li>{% if item.link_url %}{{ item.citation_before_link | escape }}<a href="{{ item.link_url | escape }}">{{ item.link_text | escape }}</a>{{ item.citation_after_link | escape }}{% else %}{{ item.citation | escape }}{% endif %}</li>{% endfor %}</ol>
-{% endfor %}
-</section>
-<section id="public">
-<h2>Public and Professional Lectures <span lang="ja">／ 一般・実務者向け講演</span></h2>
-{% assign public_years = site.data.lectures_public_professional | group_by_exp: "item", "item.date | slice: 0, 4" %}
-{% for yr in public_years %}
-<h3>{{ yr.name }}</h3>
-<ol class="bibliography">{% for item in yr.items %}<li>{{ item.citation | escape }}{% if item.url %} <a href="{{ item.url | escape }}">動画</a>{% endif %}</li>{% endfor %}</ol>
-{% endfor %}
 </section>
 </main><footer><div class="wrap">© {{ site.time | date: '%Y' }} Kimihiro Hino · The University of Tokyo</div></footer>
 </body>
