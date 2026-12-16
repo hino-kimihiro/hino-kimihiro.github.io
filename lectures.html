@@ -75,7 +75,7 @@ layout: null
 {% assign academic_years = site.data.lectures_academic_all | group_by_exp: "item", "item.date | slice: 0, 4" %}
 {% for yr in academic_years %}
 <h3>{{ yr.name }}</h3>
-<ol class="bibliography">{% for item in yr.items %}<li>{{ item.citation | escape }}</li>{% endfor %}</ol>
+<ol class="bibliography">{% for item in yr.items %}<li>{% if item.link_url %}{{ item.citation_before_link | escape }}<a href="{{ item.link_url | escape }}">{{ item.link_text | escape }}</a>{{ item.citation_after_link | escape }}{% else %}{{ item.citation | escape }}{% endif %}</li>{% endfor %}</ol>
 {% endfor %}
 </section>
 <section id="public">
