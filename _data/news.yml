@@ -1,4 +1,7 @@
 # 新しいニュースを先頭に追加してください。日付は YYYY-MM-DD、年だけなら YYYY を使用。
+- date: '2026-12-18'
+  display_date: '2026.12.18'
+  title: '茨城県警察CPR（Crime Prevention Research）アドバイザーに就任しました。'
 - date: '2026-12-13'
   display_date: '2026.12.13'
   title: 'Still managed a sub-90-minute half marathon this season.'
