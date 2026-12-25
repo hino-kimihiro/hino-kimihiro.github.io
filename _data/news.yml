@@ -1,4 +1,8 @@
 # 新しいニュースを先頭に追加してください。日付は YYYY-MM-DD、年だけなら YYYY を使用。
+- date: '2026-12-25'
+  display_date: '2026.12.25'
+  title: '研究代表者を務める科研費基盤研究（A）の成果を紹介するウェブサイト「安全と身体活動を両立する通学」を公開しました。'
+  url: 'https://ua.t.u-tokyo.ac.jp/active-school-travel/'
 - date: '2026-12-18'
   display_date: '2026.12.18'
   title: '茨城県警察CPR（Crime Prevention Research）アドバイザーに就任しました。'
