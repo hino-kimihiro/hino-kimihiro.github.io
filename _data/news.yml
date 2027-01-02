@@ -1,4 +1,9 @@
 # 新しいニュースを先頭に追加してください。日付は YYYY-MM-DD、年だけなら YYYY を使用。
+- date: '2027-01-01'
+  display_date: '2027.01.01'
+  title: 'Elsevierの新しい国際学術誌 Cities: Global Perspectives（Cities の姉妹誌）の編集委員に就任しました。'
+  journal: 'Cities: Global Perspectives'
+  url: 'https://www.sciencedirect.com/journal/cities-global-perspectives/about/editorial-board'
 - date: '2026-12-30'
   display_date: '2026.12.30'
   title: '防犯灯整備についてインタビューに協力した記事が、日本経済新聞に掲載されました。'
