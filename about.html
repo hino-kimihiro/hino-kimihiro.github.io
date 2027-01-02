@@ -47,7 +47,7 @@ layout: null
 <ul class="memberships">{% for item in site.data.about.memberships %}<li><a href="{{ item.url | escape }}">{{ item.name | escape }}</a> {% if item.english and item.english != item.name %}<span lang="en">/ {{ item.english | escape }}</span>{% endif %}</li>{% endfor %}</ul>
 </section>
 <section id="editorial"><h2>Editorial Activities <span lang="ja">／ 編集活動</span></h2>
-<ul class="entries">{% for item in site.data.about.editorial_activities %}<li><span class="period">{{ item.period | escape }}</span><span>{{ item.role | escape }}, <a href="{{ item.url | escape }}"><em>{{ item.journal | escape }}</em></a> ({{ item.publisher | escape }})</span></li>{% endfor %}</ul>
+<ul class="entries">{% for item in site.data.about.editorial_activities %}<li><span class="period">{{ item.period | escape }}</span><span>{% if item.description %}{{ item.description | escape }}{% else %}{{ item.role | escape }}, {% if item.journal %}<a href="{{ item.url | escape }}"><em>{{ item.journal | escape }}</em></a>{% else %}<a href="{{ item.url | escape }}">{{ item.organization | escape }}</a>{% endif %}{% if item.publisher %} ({{ item.publisher | escape }}){% endif %}{% endif %}</span></li>{% endfor %}</ul>
 </section>
 <section id="awards"><h2>Awards <span lang="ja">／ 受賞歴</span></h2>
 <h3>Individual and Lead Awards <span lang="ja">／ 個人・代表としての受賞</span></h3>
